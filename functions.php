@@ -839,6 +839,20 @@ add_action('wp_ajax_nopriv_cyclon_show_blogposts', 'cyclon_show_blogposts');
 add_action('wp_ajax_cyclon_show_blogposts', 'cyclon_show_blogposts');
 
 
+// Ninja Forms: let editors view and export submissions (forms and settings stay admin-only)
+function cyclon_nf_submissions_capability()
+{
+    return 'edit_others_posts';
+}
+add_filter('ninja_forms_admin_submissions_capabilities', 'cyclon_nf_submissions_capability');
+
+// Same filter is used as a capability string (bulk download) and as a bool (REST, CSV export)
+function cyclon_nf_allow_get_submissions($allowed)
+{
+    return is_string($allowed) ? cyclon_nf_submissions_capability() : current_user_can(cyclon_nf_submissions_capability());
+}
+add_filter('ninja_forms_api_allow_get_submissions', 'cyclon_nf_allow_get_submissions');
+
 add_filter('xmlrpc_enabled', '__return_false');
 
 add_filter('get_terms_args', function ($args, $taxonomies) {
