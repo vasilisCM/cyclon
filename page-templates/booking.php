@@ -6,7 +6,7 @@ get_header(); ?>
 
 <main id="primary" class="main-content cyclon_blog">
 
-    <section class="">
+    <section class="booking__container">
         <div class="technologyIntro__container">
             <div>
                 <p><?php echo get_field('hero_text__booking'); ?></p>

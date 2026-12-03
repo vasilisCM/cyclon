@@ -329,12 +329,12 @@
             </div>
         <?php elseif (is_page_template('page-templates/booking.php')): ?>
 
-            <div class="taxHeader taxHeader2"
+            <div class="taxHeader taxHeader2 booking-hero"
                 style="background: #042a5d; background-image:url(<?php echo get_field('header_image'); ?>)">
                 <div class="container">
                     <div class="row">
 
-                        <div class="col-lg-5 col-md-5 col-sm-12 col-xs-12">
+                        <div class="col-lg-7 col-md-7 col-sm-12 col-xs-12">
                             <div class="taxHeader__Content" style="justify-content: flex-start;">
                                 <div class="taxHeader__Content__Inner">
                                     <div class="container">

@@ -2314,4 +2314,22 @@ img {
   cursor: pointer;
 }
 
+/* Booking Hero */
+.booking-hero {
+  background-position: center !important;
+}
+
+.booking-hero h1 {
+  font-size: calc(min(max(30px, 60 / 1920 * 100vw), 60px)) !important;
+}
+
+.booking__container {
+  padding-inline: 20px;
+}
+@media only screen and (max-width: 767px) {
+.booking-hero h1 {
+ margin-top: 120px !important;
+}
+}
+
 
