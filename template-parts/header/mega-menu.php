@@ -7,6 +7,7 @@
                 $secondary_image = get_sub_field('image_2', 'option');
                 $heading         = get_sub_field('heading', 'option');
                 $text            = get_sub_field('text', 'option');
+                $index           = get_row_index() - 1; // ACF rows are 1-based; panels are 0-based
                 ?>
                 <article
                     class="mega-menu__item<?php echo 0 === $index ? ' is-active' : ''; ?>"
